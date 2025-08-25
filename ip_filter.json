@@ -1,0 +1,8 @@
+
+{
+  "mode": "Enabled",
+  "publicNetworkSource": {
+    "allowedIpCidrRanges": ["91.234.246.133/32"]
+  },
+  "allowAllServiceAgentAccess": false
+}
